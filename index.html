@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlight Cinema - Modular</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="stylechung.css">
+    
+    <link rel="stylesheet" href="modules/taikhoan/taikhoan.css">
+    <link rel="stylesheet" href="modules/datve/datve.css">
+    <link rel="stylesheet" href="modules/combo/combo.css">
+    <link rel="stylesheet" href="modules/thanhtoan/thanhtoan.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card account-section">
+            <h2 class="section-title"><i class="fa-solid fa-circle-user"></i> Tài Khoản</h2>
+            <div class="account-info">
+                <div class="form-group"><input type="text" id="user-name" readonly></div>
+                <div class="form-group"><input type="text" id="user-points" readonly style="background:#fff3cd; color:#856404;"></div>
+            </div>
+        </div>
+
+        <div class="card booking-section">
+            <h2 class="section-title"><i class="fa-solid fa-film"></i> Chọn Ghế</h2>
+            <div class="screen-container"><div class="screen">MÀN HÌNH</div></div>
+            <div id="seat-map" class="seat-grid"></div>
+        </div>
+
+        <div class="card combo-section">
+            <h2 class="section-title"><i class="fa-solid fa-mug-hot"></i> Chọn Combo</h2>
+            <div id="combo-list"></div>
+        </div>
+
+        <div class="card payment-section">
+            <h2 class="section-title"><i class="fa-solid fa-wallet"></i> Thanh Toán</h2>
+            <div class="payment-info">
+                <div class="bill-row"><span>Ghế chọn:</span> <span id="display-seats" style="font-weight:bold">...</span></div>
+                <div class="bill-row"><span>Vé phim:</span> <span id="price-ticket">0 đ</span></div>
+                <div class="bill-row"><span>Combo:</span> <span id="price-combo">0 đ</span></div>
+                <div class="bill-row total-row"><span>TỔNG CỘNG:</span> <span id="total-amount">0 đ</span></div>
+            </div>
+            <button class="btn-checkout" onclick="processCheckout()">XÁC NHẬN THANH TOÁN</button>
+        </div>
+    </div>
+
+    <script src="jschung.js"></script>
+
+    <script src="modules/taikhoan/taikhoan.js"></script>
+    <script src="modules/datve/datve.js"></script>
+    <script src="modules/combo/combo.js"></script>
+    <script src="modules/thanhtoan/thanhtoan.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initTaikhoanModule(); 
+            initDatveModule();    
+            initComboModule();  
+        });
+    </script>
+</body>
+</html>

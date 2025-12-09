@@ -1,0 +1,7 @@
+.combo-item { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px dashed #eee; }
+.combo-controls { display: flex; align-items: center; gap: 10px; }
+.combo-controls button {
+    width: 30px; height: 30px; background: #e3f2fd; color: #0056b3;
+    border: none; border-radius: 50%; cursor: pointer; font-weight: bold;
+}
+.combo-controls button:hover { background: #0056b3; color: white; }
